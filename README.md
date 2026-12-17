@@ -6,9 +6,9 @@
 
 Entry for the make.fun Midnight Pantry Rescue Recipe Cards bounty.
 
-`main.py` (Python standard library only) writes a 927-character recipe card —
-midnight sardine-lemon spaghetti with crisp crumbs, exact ratios, a timed
-step-by-step method and one pro tip — to `entry.txt` in
+`main.py` (Python standard library only) writes an 858-character recipe card —
+midnight miso-butter spaghetti with frozen peas and chilli crisp, exact
+ratios, a timed step-by-step method and one pro tip — to `entry.txt` in
 `$MAKEFUN_OUTPUT_DIR` (falling back to `/output`), mode 0644.
 
 Run it:

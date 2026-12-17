@@ -1,23 +1,22 @@
 import os
 
-CARD = """MIDNIGHT SARDINE-LEMON SPAGHETTI — 1 bowl, 12 min
-Silky, salty, lemon-bright, crisp-crumbed.
+CARD = """MIDNIGHT MISO-BUTTER SPAGHETTI — 1 bowl, 11 min
+Nutty brown butter, deep miso, sweet peas, chilli heat.
 
 100 g spaghetti
-1 tin sardines in olive oil (~100 g drained), oil reserved
-30 g panko or dry breadcrumbs
-2 garlic cloves, sliced; 1/2 tsp chilli flakes
-1/2 lemon: zest + 15 ml juice (or 2 tsp vinegar)
-1 tsp fine salt; black pepper
+40 g butter
+1 tbsp white miso paste
+100 g frozen peas
+1 tsp chilli crisp (or 1/2 tsp chilli flakes)
+1 tsp rice vinegar; 1 tsp sesame seeds; black pepper
 
-1. Boil 1 L water with the salt; cook pasta 1 min shy of packet time. Save pasta water.
-2. Medium heat: toast crumbs in 1 tbsp sardine oil, 2 min, to deep gold. Set aside.
-3. Low heat: 1 tbsp sardine oil + garlic + chilli, 60-90 sec, fragrant, not brown.
-4. Add sardines in big chunks; warm 1 min.
-5. Add pasta + 80 ml pasta water; toss hard 60 sec until glossy and clinging.
-6. Off heat: lemon zest and juice, plenty of pepper. Top with crumbs.
+1. Boil 1 L water with 1/2 tsp salt; cook pasta 1 min shy of packet time, peas in for the last 60 sec. Drain, saving pasta water.
+2. In the last 3 min, medium heat: melt butter, swirling, 2-3 min until amber and nutty-smelling.
+3. Off heat: whisk miso, vinegar and 80 ml hot pasta water into the butter.
+4. Low heat: pasta and peas back in; toss 60 sec until glossy and clinging.
+5. Top with chilli crisp, sesame and plenty of black pepper.
 
-Pro tip: lemon goes in off the heat, sardines stay chunky — cooked lemon dulls, mashed sardines go grey and fishy; late and chunky stays bright and rich.
+Pro tip: miso never boils — boiling kills its aroma and turns it grainy. Whisked off the heat with hot pasta water, it stays silky and deep.
 """
 
 out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
